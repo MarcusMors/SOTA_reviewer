@@ -2,7 +2,7 @@ arxiv==2.4.1
 certifi==2026.2.25
 charset-normalizer==3.4.6
 feedparser==6.0.12
-idna==3.11
+idna==3.15
 numpy==2.4.3
 pandas==3.0.1
 python-dateutil==2.9.0.post0
